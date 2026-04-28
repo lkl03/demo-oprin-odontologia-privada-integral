@@ -1,2 +1,7 @@
-# demo-oprin-odontologia-privada-integral
-Demo web para OPRIN - ODONTOLOGÍA PRIVADA INTEGRAL — diseñada por eterlab.
+# OPRIN - ODONTOLOGÍA PRIVADA INTEGRAL
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
